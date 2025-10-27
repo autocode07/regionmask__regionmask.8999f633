@@ -42,8 +42,6 @@ def _from_mapping(lon_or_obj, name):
 
 def _get_cf_coords(obj, name, required=False):
 
-    coord_name = obj.cf.coordinates.get(name)
-
     if not coord_name:
         if required:
             raise ValueError(f"Found no coords for {name}")
